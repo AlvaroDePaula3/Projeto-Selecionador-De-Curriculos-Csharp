@@ -1,0 +1,157 @@
+:root {
+    --vermelho: #800000;
+    --vermelho-hover: #660000;
+    --branco: #f5f5f5;
+    --cinza: #e0e0e0;
+    --texto-claro: #333333;
+    --fundo-claro: #ffffff;
+    --fundo-escuro: #1a1a1a;
+    --card-claro: #ffffff;
+    --card-escuro: #2d2d2d;
+}
+
+body.dark-mode {
+    --branco: #1a1a1a;
+    --texto-claro: #ffffff;
+    --fundo-claro: #1a1a1a;
+    --card-claro: #2d2d2d;
+    --cinza: #444444;
+}
+
+body {
+    background-color: var(--fundo-claro);
+    color: var(--texto-claro);
+    transition: 0.3s ease;
+}
+
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    background: var(--vermelho);
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    color: white;
+    font-size: 1.3rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(128, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.theme-toggle:hover { transform: scale(1.1) rotate(15deg); }
+
+.navbar-custom {
+    background-color: var(--vermelho);
+    padding: 12px 0;
+}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: white !important;
+    font-weight: 500;
+}
+.navbar-custom .navbar-brand:hover,
+.navbar-custom .nav-link:hover {
+    color: #ffd6d6 !important;
+}
+.navbar-custom .nav-link.active {
+    background-color: rgba(255,255,255,0.15);
+    border-radius: 8px;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, var(--vermelho) 0%, #4d0000 100%);
+    color: white;
+    padding: 80px 0 60px;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+}
+.hero-title { font-size: 3.2rem; font-weight: 800; }
+.hero-title .highlight::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: rgba(255,255,255,0.3);
+}
+.hero-actions .btn-primary {
+    background: white;
+    color: var(--vermelho);
+    border: none;
+    font-weight: 600;
+}
+.hero-actions .btn-primary:hover { background: #f0f0f0; transform: translateY(-2px); }
+.hero-illustration i { font-size: 5rem; margin: 0 1rem; opacity: 0.9; }
+
+.features-section { padding: 80px 0; background: var(--branco); }
+.feature-card {
+    background: var(--card-claro);
+    padding: 2rem;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    height: 100%;
+}
+.feature-card:hover { transform: translateY(-8px); border-color: var(--vermelho); }
+.feature-icon { font-size: 2.8rem; color: var(--vermelho); margin-bottom: 1rem; }
+
+.footer-custom {
+    background: var(--vermelho);
+    color: white;
+    padding: 40px 0 20px;
+}
+.footer-custom a { color: rgba(255,255,255,0.8); text-decoration: none; }
+.footer-custom a:hover { color: white; }
+
+.recrutador-page { padding: 40px 0; }
+.card-panel {
+    background: var(--card-claro);
+    border-radius: 16px;
+    padding: 1.8rem;
+    margin-bottom: 1.8rem;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    border: 1px solid var(--cinza);
+}
+.card-panel h2 { font-size: 1.4rem; font-weight: 700; }
+.card-panel h2 i { color: var(--vermelho); margin-right: 8px; }
+
+.upload-area {
+    border: 2px dashed var(--cinza);
+    border-radius: 12px;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+    cursor: pointer;
+}
+.upload-area:hover { border-color: var(--vermelho); background: rgba(128,0,0,0.05); }
+.upload-area i { font-size: 3rem; color: var(--vermelho); }
+
+.file-list ul { list-style: none; padding: 0; max-height: 200px; overflow-y: auto; }
+.file-list ul li {
+    padding: 6px 10px;
+    border-radius: 6px;
+    background: var(--branco);
+    margin-bottom: 4px;
+}
+
+.btn-primary {
+    background: var(--vermelho);
+    border: none;
+    color: white;
+    font-weight: 600;
+}
+.btn-primary:hover { background: var(--vermelho-hover); transform: translateY(-2px); }
+
+@media (max-width: 768px) {
+    .hero-title { font-size: 2rem; }
+    .hero-illustration i { font-size: 3rem; }
+    .hero-actions { flex-direction: column; align-items: center; }
+    .card-panel { padding: 1.2rem; }
+    .theme-toggle { width: 40px; height: 40px; font-size: 1rem; }
+}
