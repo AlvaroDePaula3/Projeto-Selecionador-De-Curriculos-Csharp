@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "tAgN9lJVJCTC0os9sDr+BnDflsl77idXw1+PuPbZN3+hCDpzB4Ndbu9BeiBMWf/WFRSy/xsPnlphHDyPwbMsLg==",
+  "dgSpecHash": "myUCuNu40v6RdULG1xxh3uIiGA6GJp1s9tpbn7Qa+cNjfCWVKf2CkakBqKFYaeLlP04WLipBwKBYObzgKfkf+A==",
   "success": true,
-  "projectFilePath": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Projeto Selecionador Currículos\\Backend\\ApiCurriculos\\ApiCurriculos.csproj",
+  "projectFilePath": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Projetos TI\\Projeto Selecionador Currículos\\Backend\\ApiCurriculos\\ApiCurriculos.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\alvar\\.nuget\\packages\\documentformat.openxml\\3.5.1\\documentformat.openxml.3.5.1.nupkg.sha512",
     "C:\\Users\\alvar\\.nuget\\packages\\documentformat.openxml.framework\\3.5.1\\documentformat.openxml.framework.3.5.1.nupkg.sha512",

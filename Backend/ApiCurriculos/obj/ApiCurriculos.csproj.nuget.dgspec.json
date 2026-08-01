@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Projeto Selecionador Currículos\\Backend\\ApiCurriculos\\ApiCurriculos.csproj": {}
+    "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Projetos TI\\Projeto Selecionador Currículos\\Backend\\ApiCurriculos\\ApiCurriculos.csproj": {}
   },
   "projects": {
-    "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Projeto Selecionador Currículos\\Backend\\ApiCurriculos\\ApiCurriculos.csproj": {
+    "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Projetos TI\\Projeto Selecionador Currículos\\Backend\\ApiCurriculos\\ApiCurriculos.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Projeto Selecionador Currículos\\Backend\\ApiCurriculos\\ApiCurriculos.csproj",
+        "projectUniqueName": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Projetos TI\\Projeto Selecionador Currículos\\Backend\\ApiCurriculos\\ApiCurriculos.csproj",
         "projectName": "ApiCurriculos",
-        "projectPath": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Projeto Selecionador Currículos\\Backend\\ApiCurriculos\\ApiCurriculos.csproj",
+        "projectPath": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Projetos TI\\Projeto Selecionador Currículos\\Backend\\ApiCurriculos\\ApiCurriculos.csproj",
         "packagesPath": "C:\\Users\\alvar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Projeto Selecionador Currículos\\Backend\\ApiCurriculos\\obj\\",
+        "outputPath": "C:\\Users\\alvar\\OneDrive\\Área de Trabalho\\Projetos TI\\Projeto Selecionador Currículos\\Backend\\ApiCurriculos\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
